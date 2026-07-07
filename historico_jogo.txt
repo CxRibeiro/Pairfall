@@ -1,0 +1,1227 @@
+2026-04-25 16:01:41 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:02:08 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:02:25 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:02:41 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 16:03:50 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-25 16:09:34 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:10:26 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-25 16:10:52 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 16:15:02 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-25 16:15:09 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-04-25 16:17:27 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-04-25 16:17:33 | Morte de jogador | fase=2 estrelas=0 mortes=4
+2026-04-25 16:18:25 | Morte de jogador | fase=2 estrelas=0 mortes=5
+2026-04-25 16:18:30 | Morte de jogador | fase=2 estrelas=0 mortes=6
+2026-04-25 16:18:44 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-25 16:18:57 | Print salvo: screenshots/screenshot_001.bmp | fase=1 estrelas=3 mortes=0
+2026-04-25 16:19:25 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:19:39 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:19:39 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:19:40 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:19:40 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:19:40 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-25 16:27:29 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-25 16:27:34 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-04-25 16:27:47 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 16:28:01 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-25 16:28:03 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-04-25 16:31:46 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 17:44:37 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 17:44:45 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-25 17:44:47 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-04-25 17:45:00 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 17:50:30 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 17:50:46 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 17:51:18 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-25 17:51:36 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-25 18:01:00 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 18:01:13 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-25 18:01:19 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-04-25 18:03:57 | Jogo pausado | fase=1 estrelas=1 mortes=2
+2026-04-25 18:03:59 | Jogo despausado | fase=1 estrelas=1 mortes=2
+2026-04-25 18:04:10 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 21:45:46 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-25 21:46:01 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-25 21:46:20 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-25 21:46:31 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-25 21:46:36 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-04-25 21:46:41 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-04-25 21:46:46 | Morte de jogador | fase=2 estrelas=0 mortes=4
+2026-04-25 21:47:02 | Morte de jogador | fase=2 estrelas=0 mortes=5
+2026-04-25 21:47:27 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-26 11:11:45 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 11:12:03 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 11:17:14 | Jogo iniciado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:17:35 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 11:20:45 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 11:21:26 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-26 11:21:29 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:29 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:30 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:30 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:31 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:34 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:35 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:36 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:21:37 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:38 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:39 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:39 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:40 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:40 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:40 | Jogo pausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:23:41 | Jogo despausado por controle | fase=1 estrelas=3 mortes=0
+2026-04-26 11:24:44 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 11:25:23 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-26 11:25:26 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-04-26 11:25:31 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-04-26 11:25:38 | Morte de jogador | fase=2 estrelas=0 mortes=4
+2026-04-26 11:25:43 | Morte de jogador | fase=2 estrelas=0 mortes=5
+2026-04-26 11:56:30 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 11:56:38 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 11:56:50 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 12:23:42 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 12:23:57 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 12:33:10 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 12:33:27 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 12:37:44 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 12:37:58 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 12:38:38 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-26 12:46:58 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 12:47:06 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 12:47:18 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 12:55:24 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 12:55:49 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 12:56:19 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:02:41 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:02:58 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 13:03:51 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:04:05 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 13:07:39 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:08:21 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 13:08:49 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 13:09:20 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-26 13:09:29 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-04-26 13:10:36 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-04-26 13:10:52 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-26 13:32:36 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:32:51 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:32:52 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:33:09 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:33:49 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:34:02 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:34:09 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:34:10 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:35:38 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:36:29 | Print salvo: screenshots/screenshot_001.bmp | fase=1 estrelas=3 mortes=0
+2026-04-26 13:36:55 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 13:37:27 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-26 13:37:47 | Mudanca de fase: 2 -> 3 | fase=3 estrelas=3 mortes=0
+2026-04-26 13:37:53 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 13:59:06 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 13:59:23 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:05:19 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:05:33 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:08:03 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:08:18 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:10:57 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:11:13 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:21:44 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:21:55 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 14:22:09 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:24:07 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:24:54 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:27:12 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:27:34 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:31:12 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:31:30 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:32:09 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:32:23 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:33:17 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:33:28 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 14:33:39 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:34:22 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:34:32 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 14:34:43 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:37:47 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:38:06 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:39:45 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:39:52 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 14:40:02 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:41:44 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:41:56 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 14:42:05 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:49:11 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:49:22 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-26 14:49:32 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:53:32 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:53:44 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-26 14:58:03 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-26 14:58:16 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 12:23:15 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 12:23:53 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 12:32:54 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 12:33:07 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 12:33:16 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 12:33:29 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 12:34:21 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 12:34:43 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 12:35:00 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-04-30 12:52:23 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 12:52:38 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 12:52:55 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-04-30 13:38:30 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 13:38:38 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-04-30 13:38:40 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-04-30 13:38:45 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-30 13:38:53 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-04-30 13:39:09 | Jogo pausado | fase=1 estrelas=1 mortes=2
+2026-04-30 13:39:11 | Jogo despausado | fase=1 estrelas=1 mortes=2
+2026-04-30 13:39:24 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 13:39:34 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-30 14:45:58 | Jogo concluido | fase=2 estrelas=2 mortes=1
+2026-04-30 15:01:06 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 15:01:19 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 15:01:35 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-04-30 15:42:46 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 15:42:57 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 15:45:29 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-04-30 15:45:37 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-04-30 15:45:45 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-04-30 15:45:57 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-04-30 15:46:08 | Jogo concluido | fase=2 estrelas=2 mortes=1
+2026-05-02 15:10:36 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:10:48 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:20:02 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:20:14 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:24:25 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:24:37 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:33:53 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:34:03 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 15:34:11 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:35:05 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:35:13 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 15:35:21 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:36:03 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:36:14 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:37:13 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:37:25 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:44:49 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:45:01 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:47:15 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 15:53:10 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:53:22 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:54:46 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 15:54:58 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 15:59:51 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:00:02 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 16:00:30 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 16:04:14 | Jogo iniciado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:04:19 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 16:04:22 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 16:04:23 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 16:04:23 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 16:25:48 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:25:50 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:25:50 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:25:57 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:26:14 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 16:26:16 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 16:26:18 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 16:26:18 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 16:27:03 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:44 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:48 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:48 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:48 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:48 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:49 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:49 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:49 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:50 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:50 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:39:51 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:40:04 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 16:40:27 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:40:39 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 16:40:41 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 16:52:18 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:52:22 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:52:43 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 16:52:49 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:13 | Jogo retomado pelo menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:16 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:17 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:17 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:18 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:19 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:20 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:21 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:23 | Jogo retomado pelo menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:24 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:28 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:30 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 16:53:34 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 16:59:15 | Jogo iniciado pelo teclado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:07 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:13 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:50 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:50 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:52 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:53 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:53 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:00:54 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:04 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:04 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:06 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:06 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:08 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:09 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:01:18 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:10:51 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:11:02 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 17:11:07 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-02 17:11:28 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:11:43 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 17:12:32 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 17:12:39 | Voltou ao menu inicial | fase=2 estrelas=3 mortes=0
+2026-05-02 17:13:53 | Tela de som aberta no menu inicial | fase=2 estrelas=3 mortes=0
+2026-05-02 17:19:33 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:38 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:39 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:40 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:40 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:41 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:42 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:43 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:43 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:43 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:50 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:19:58 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 17:20:03 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:20:17 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 17:20:26 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:20:27 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 17:20:37 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:20:50 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:04 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:16 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:18 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:21 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:28 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:29 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 17:21:31 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 17:24:49 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:24:53 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:25:07 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:25:34 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:25:35 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:27:35 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:27:59 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:28:02 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:28:31 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:09 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:16 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:28 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:30 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:31 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:32 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:36 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:50 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:55 | Volume alterado no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:46:59 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:47:01 | Jogo retomado pelo menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 17:47:04 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 17:47:06 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 17:47:08 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 17:47:08 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 17:50:46 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 17:50:59 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 17:51:59 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 17:52:02 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 17:52:04 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 17:52:04 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 17:52:38 | Print salvo: screenshots/screenshot_001.bmp | fase=2 estrelas=0 mortes=3
+2026-05-02 17:52:41 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 17:52:57 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 17:53:06 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 17:53:09 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-02 17:56:22 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:03:17 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:03:22 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:03:24 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:03:26 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:03:26 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:06:09 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:13 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:13 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:13 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:14 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:14 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:14 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-02 18:06:25 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 18:06:34 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 18:06:49 | Jogo concluido | fase=2 estrelas=2 mortes=1
+2026-05-02 18:09:11 | Novo jogo iniciado apos vitoria | fase=1 estrelas=3 mortes=0
+2026-05-02 18:09:19 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:09:21 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:09:23 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:09:23 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:10:14 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 18:10:28 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 18:10:45 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 18:11:34 | Novo jogo iniciado apos vitoria | fase=1 estrelas=3 mortes=0
+2026-05-02 18:11:40 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:11:42 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:11:48 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:11:48 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:23:04 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:23:09 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:23:11 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:23:13 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:23:13 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:24:20 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-02 18:24:23 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 18:24:28 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:24:28 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 18:24:36 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:24:42 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:24:44 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:24:48 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:24:48 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:25:25 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 18:25:36 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 18:26:22 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 18:26:54 | Novo jogo iniciado apos vitoria | fase=1 estrelas=3 mortes=0
+2026-05-02 18:26:59 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:27:01 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:27:03 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:27:03 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:38:11 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:38:17 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:38:19 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:38:21 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:38:21 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:44:21 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 18:44:28 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:44:30 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:44:32 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:44:32 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 18:47:57 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 18:48:09 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 18:48:27 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 18:56:58 | Novo jogo iniciado apos vitoria | fase=1 estrelas=3 mortes=0
+2026-05-02 18:57:04 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 18:57:12 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 18:57:14 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 18:57:14 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 19:02:43 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:02:49 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 19:02:51 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 19:02:53 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 19:02:53 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 19:05:55 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:06:00 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 19:06:02 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 19:06:04 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 19:06:04 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 19:07:00 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:07:06 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 19:07:08 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 19:07:10 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 19:07:10 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 19:07:30 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 19:07:42 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:02 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:04 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:07 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:07 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:08 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:09 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:10 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:12 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:12 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:13 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:15 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:16 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:17 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:18 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:18 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:20 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:20 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:22 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:23 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:24 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-02 19:08:32 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 19:08:35 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 19:08:38 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 19:08:38 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 19:08:42 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 19:08:56 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 19:09:51 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 19:22:52 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:23:06 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 19:23:19 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 19:24:10 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:24:21 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 19:24:23 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:24:29 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:24:30 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:24:31 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:26:18 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:26:26 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:26:27 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:30:37 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:32:13 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:32:14 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:32:22 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 19:32:27 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:32:30 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:32:38 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 19:35:26 | Jogo pausado | fase=1 estrelas=2 mortes=1
+2026-05-02 19:35:27 | Voltou ao menu inicial | fase=1 estrelas=2 mortes=1
+2026-05-02 19:35:28 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:35:33 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 19:35:34 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:35:35 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:40:14 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:42:08 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 19:42:09 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:42:59 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:42:59 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:43:11 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:43:27 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:44:10 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:47:53 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:48:49 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:49:26 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:49:47 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:49:48 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:49:49 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:49:54 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:52:37 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:53:39 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:53:40 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:54:00 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:54:04 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 19:54:07 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:55:45 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 19:55:52 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 19:55:59 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 19:56:08 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 19:56:09 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:56:13 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:58:42 | Jogo retomado pelo menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-02 19:58:45 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 19:58:47 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 19:58:49 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 19:58:49 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 19:59:04 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 19:59:16 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 19:59:31 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 20:00:09 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:05:07 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:05:35 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-02 20:05:41 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 20:09:40 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:09:46 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 20:09:48 | Jogo pausado | fase=1 estrelas=2 mortes=1
+2026-05-02 20:09:49 | Voltou ao menu inicial | fase=1 estrelas=2 mortes=1
+2026-05-02 20:09:50 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:10:02 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:14:39 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:14:55 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:14:59 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 20:15:02 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 20:15:04 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 20:15:04 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 20:15:39 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-02 20:16:20 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-02 20:16:21 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:29:45 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:29:58 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:38:13 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:38:25 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:44:14 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:44:26 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:51:25 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 20:52:13 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:52:24 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 20:52:26 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 20:52:33 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 20:52:33 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 20:52:44 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 20:52:55 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:53:15 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 20:53:37 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 20:53:49 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 20:53:49 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 20:53:51 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 20:54:03 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 20:54:18 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 20:57:44 | Novo jogo iniciado apos vitoria | fase=1 estrelas=3 mortes=0
+2026-05-02 20:57:49 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 20:57:51 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 20:57:53 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 20:57:53 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 21:04:43 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 21:05:01 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 21:05:14 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 21:05:18 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 21:05:20 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 21:05:22 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 21:05:22 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 21:05:42 | Novo jogo iniciado apos game over | fase=1 estrelas=3 mortes=0
+2026-05-02 21:05:53 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 21:06:05 | Jogo concluido | fase=2 estrelas=3 mortes=0
+2026-05-02 21:15:30 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 21:15:46 | Mudanca de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-02 21:15:49 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-02 21:15:51 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-02 21:15:53 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-02 21:15:53 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-02 21:48:09 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 21:48:25 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 21:48:27 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 21:48:29 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 21:48:29 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-02 21:49:16 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-02 21:49:26 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-02 21:49:29 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-02 21:49:31 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-02 21:49:31 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-03 12:08:28 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 12:08:48 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 12:08:50 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-03 12:08:51 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-03 12:08:51 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-03 12:09:05 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 12:09:10 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-03 12:09:12 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 12:13:10 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 12:13:16 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 12:13:18 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-03 12:13:20 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-03 12:13:20 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-03 12:13:43 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 12:14:16 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 12:14:22 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-03 12:14:25 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-03 12:14:27 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-03 12:14:32 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-03 12:14:43 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-03 12:14:57 | Jogo concluído | fase=2 estrelas=2 mortes=1
+2026-05-03 12:15:16 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-05-03 12:15:20 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-03 12:15:21 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 12:17:17 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 12:17:19 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-03 12:17:33 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 12:17:50 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 12:18:14 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-03 12:18:16 | Tela de som aberta no pause | fase=2 estrelas=3 mortes=0
+2026-05-03 12:18:17 | Voltou ao menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-03 12:18:18 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-03 12:18:21 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-03 12:18:24 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-03 12:18:26 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-03 12:18:26 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-03 12:18:43 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 12:18:54 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 12:19:09 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-03 12:23:18 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 12:23:19 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-03 12:23:20 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 12:23:51 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 12:23:52 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-03 12:23:54 | Jogo despausado | fase=2 estrelas=3 mortes=0
+2026-05-03 12:23:55 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-03 12:23:55 | Jogo despausado | fase=2 estrelas=3 mortes=0
+2026-05-03 12:23:57 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-03 12:24:00 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-03 12:24:02 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-03 12:24:02 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-03 12:24:24 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:01 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:05 | Tela de som aberta no pause | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:07 | Volume alterado no pause | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:08 | Voltou ao menu de pause | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:21 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:54 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 12:25:55 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-03 12:26:02 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 12:26:08 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 12:26:10 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-03 12:26:12 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-03 12:26:12 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-03 12:26:41 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 12:26:53 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 12:27:25 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-03 16:37:57 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 16:37:59 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 16:38:00 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-03 16:38:01 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-03 16:38:08 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 16:38:32 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 16:39:08 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-03 16:39:31 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-03 16:39:37 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-03 16:39:37 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-03 16:40:13 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 16:40:24 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 16:40:39 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-03 16:41:56 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-05-03 16:42:21 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 16:42:29 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 17:30:07 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 17:30:18 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-03 17:30:21 | Tela de som aberta no menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-03 17:30:22 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 17:30:23 | Voltou ao menu inicial de som | fase=1 estrelas=3 mortes=0
+2026-05-03 17:30:24 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-03 17:31:05 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-03 17:31:32 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 17:31:52 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-03 17:32:21 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-03 17:33:10 | Jogo concluído | fase=2 estrelas=2 mortes=1
+2026-05-03 17:33:56 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-05-03 17:34:01 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 17:34:03 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-03 17:34:05 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-03 17:34:05 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-03 17:34:23 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-03 17:34:30 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-03 17:34:35 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-03 17:34:37 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-03 17:34:37 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-04 19:46:50 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-04 19:47:00 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-04 19:47:09 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-04 19:47:24 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-04 19:47:57 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-04 19:48:08 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-04 19:48:09 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-04 19:48:11 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-04 19:48:11 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-06 22:48:55 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-06 22:49:07 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-07 22:27:38 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 10:17:57 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 12:52:44 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 13:02:10 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 13:14:41 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 13:14:57 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-08 13:15:09 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-08 17:22:16 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 19:18:27 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-08 19:19:56 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-08 19:19:58 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-08 19:20:04 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-08 19:20:04 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-08 22:35:28 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-09 15:36:06 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 15:36:40 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-09 15:36:57 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-09 15:36:59 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-09 15:37:01 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-09 15:37:01 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-09 15:37:03 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-09 15:37:15 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-09 15:37:26 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-09 17:16:19 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 17:19:33 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 17:24:32 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 17:25:10 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-09 17:28:21 | Jogo pausado | fase=1 estrelas=2 mortes=1
+2026-05-09 17:28:21 | Jogo despausado | fase=1 estrelas=2 mortes=1
+2026-05-09 17:28:40 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 17:28:54 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-09 17:29:04 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-09 17:40:48 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 17:41:13 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-09 17:41:40 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 17:43:55 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-09 18:11:18 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 18:11:30 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-09 18:13:17 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-09 18:13:18 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-09 18:13:18 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-09 18:13:23 | Jogo retomado pelo menu de pause | fase=2 estrelas=3 mortes=0
+2026-05-09 18:13:25 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-09 18:13:28 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-09 18:13:30 | Morte de jogador | fase=2 estrelas=0 mortes=3
+2026-05-09 18:13:30 | Game over: sem estrelas | fase=2 estrelas=0 mortes=3
+2026-05-09 18:38:25 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-09 18:38:31 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-09 18:38:33 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-09 18:38:35 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-09 18:38:35 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-09 18:38:57 | Voltou ao menu inicial | fase=1 estrelas=0 mortes=3
+2026-05-09 19:20:27 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-10 11:31:44 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-10 11:32:35 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-10 11:32:43 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-10 11:33:32 | Jogo concluído | fase=2 estrelas=2 mortes=1
+2026-05-10 11:33:37 | Voltou ao menu inicial | fase=2 estrelas=2 mortes=1
+2026-05-10 11:33:41 | Tela de som aberta no menu inicial | fase=2 estrelas=2 mortes=1
+2026-05-10 11:33:42 | Voltou ao menu inicial de som | fase=2 estrelas=2 mortes=1
+2026-05-10 12:41:06 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-10 12:42:26 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-11 16:30:47 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-11 16:33:00 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-11 16:33:14 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-11 16:33:44 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-11 16:34:04 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-11 16:34:06 | Voltou ao menu inicial | fase=2 estrelas=3 mortes=0
+2026-05-11 22:47:45 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-11 22:47:58 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-12 12:42:08 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-12 12:42:19 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-12 12:46:06 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-12 19:08:24 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-12 19:08:59 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-12 19:30:35 | Jogo iniciado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-12 20:26:51 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-12 20:26:54 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-12 20:26:55 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-12 21:20:39 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-12 21:26:10 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-12 21:27:52 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-12 22:47:29 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-12 22:47:34 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-12 22:47:48 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-12 22:47:58 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-12 22:48:10 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-12 22:48:23 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-13 07:59:26 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 07:59:32 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-13 07:59:34 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-13 07:59:39 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 07:59:46 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-13 07:59:49 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-13 08:00:09 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-13 08:14:56 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 08:17:02 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-13 08:17:06 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-13 08:17:15 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-13 08:17:18 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-13 08:17:18 | Jogo despausado | fase=2 estrelas=3 mortes=0
+2026-05-13 08:17:19 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-13 08:17:20 | Jogo despausado | fase=2 estrelas=3 mortes=0
+2026-05-13 08:17:24 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-13 08:17:25 | Jogo reiniciado pelo pause | fase=1 estrelas=3 mortes=0
+2026-05-13 08:17:46 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-13 08:17:58 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-13 08:17:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 08:18:03 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-13 08:32:34 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 08:34:37 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 08:35:04 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-13 08:35:06 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-13 08:35:07 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-13 08:35:07 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-13 08:35:17 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-13 08:35:34 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-13 08:35:56 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-13 08:36:09 | Jogo concluído | fase=2 estrelas=2 mortes=1
+2026-05-13 08:39:44 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 08:39:57 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-13 08:40:07 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-13 08:40:12 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-13 08:40:14 | Volume alterado no pause | fase=2 estrelas=3 mortes=0
+2026-05-13 08:40:16 | Jogo retomado por clique (CONTINUAR) | fase=2 estrelas=3 mortes=0
+2026-05-13 08:40:20 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-13 08:40:29 | Jogo pausado | fase=2 estrelas=2 mortes=1
+2026-05-13 08:40:31 | Voltou ao menu inicial | fase=2 estrelas=2 mortes=1
+2026-05-13 09:50:12 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-13 09:50:22 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-13 09:50:25 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 09:50:29 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-13 09:50:31 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-13 09:51:09 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-13 09:51:13 | Print salvo: screenshots/screenshot_001.bmp | fase=1 estrelas=3 mortes=0
+2026-05-13 09:51:14 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-13 09:51:16 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-13 09:51:17 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-13 15:14:55 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-14 13:04:38 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-14 13:05:11 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-14 13:05:12 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-14 13:05:13 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-14 13:05:22 | Volume alterado no pause | fase=1 estrelas=3 mortes=0
+2026-05-14 13:05:25 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-15 07:37:18 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-15 07:37:20 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:09 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:11 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:24 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:34 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:37 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:40 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-16 14:12:43 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-16 14:13:07 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-16 14:13:30 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-16 14:13:36 | Voltou ao menu inicial | fase=2 estrelas=3 mortes=0
+2026-05-17 16:01:30 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-17 16:01:33 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-17 16:01:35 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-17 16:01:40 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-17 16:02:13 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-17 16:02:24 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-17 16:02:39 | Jogo concluído | fase=2 estrelas=2 mortes=1
+2026-05-17 16:02:41 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-05-19 15:49:01 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 15:49:10 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-19 15:49:12 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-19 15:49:14 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-19 15:49:14 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-19 15:49:19 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-19 19:12:34 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-19 19:12:45 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-19 19:12:48 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 19:13:05 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-19 19:13:26 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-19 19:13:39 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-19 19:13:55 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:01 | Jogo retomado por clique (CONTINUAR) | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:04 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:06 | Jogo despausado | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:07 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:09 | Jogo despausado | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:17 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-19 19:14:21 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-05-19 19:14:24 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 19:14:27 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-19 19:39:27 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-19 19:42:51 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 19:45:03 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-19 19:45:54 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 19:46:08 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-19 19:46:23 | Jogo concluído | fase=2 estrelas=3 mortes=0
+2026-05-19 19:56:53 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 19:56:58 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-19 19:57:00 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-19 19:57:02 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-19 19:57:02 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-19 20:32:30 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 20:32:34 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 20:32:35 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-19 20:32:36 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 20:32:40 | Jogo despausado | fase=1 estrelas=3 mortes=0
+2026-05-19 20:33:01 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 20:33:05 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 20:34:28 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 20:34:31 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 21:31:43 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 21:32:14 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 21:38:36 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 21:38:40 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-19 21:38:42 | Jogo retomado por clique (CONTINUAR) | fase=1 estrelas=3 mortes=0
+2026-05-19 21:38:59 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-19 21:39:00 | Jogo pausado | fase=2 estrelas=3 mortes=0
+2026-05-19 21:39:48 | Jogo retomado por clique (CONTINUAR) | fase=2 estrelas=3 mortes=0
+2026-05-19 21:40:07 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 21:40:17 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-19 22:16:34 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 22:16:43 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-19 22:16:49 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-19 22:16:58 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-19 22:25:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-19 22:30:39 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 08:25:58 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 08:26:02 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-20 08:36:32 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 08:39:51 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 08:40:45 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 08:41:25 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 08:41:58 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 08:42:09 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 08:42:24 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-20 08:42:27 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-20 08:42:27 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-20 08:42:29 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-20 08:42:34 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 08:42:35 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-20 08:42:37 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-20 08:42:37 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-20 08:44:06 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:33:16 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:36:47 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:37:27 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:38:26 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:43:04 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:44:26 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 09:45:28 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:18:44 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:20:07 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:22:07 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-20 10:23:24 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:23:36 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 10:23:40 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-20 10:23:49 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-20 10:23:49 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-20 10:26:17 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:28:28 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:28:42 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 10:31:26 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:31:40 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 10:33:56 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 10:35:01 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:00:15 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:00:42 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 14:00:46 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-20 14:00:52 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-20 14:00:52 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-20 14:00:54 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-20 14:02:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:03:34 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:08:32 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:08:56 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:13:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:14:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:14:49 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:16:45 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:16:54 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 14:21:06 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:25:13 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:26:00 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:27:23 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 14:27:23 | Jogo iniciado pelo mouse (MENU) | fase=2 estrelas=3 mortes=0
+2026-05-20 14:28:25 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 14:28:30 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 14:28:30 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 14:35:04 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=1 mortes=0
+2026-05-20 14:35:12 | Morte de jogador | fase=1 estrelas=0 mortes=1
+2026-05-20 14:35:12 | Game over: sem estrelas | fase=1 estrelas=0 mortes=1
+2026-05-20 14:35:13 | Novo jogo iniciado após game over | fase=1 estrelas=1 mortes=0
+2026-05-20 14:57:56 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=1 mortes=0
+2026-05-20 14:58:47 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 15:54:35 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 15:54:41 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 15:54:53 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 15:56:23 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 15:56:35 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 15:58:20 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 15:58:32 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 15:59:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:02:06 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:30:25 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:37:56 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:47:42 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:48:33 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-05-20 16:48:37 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-05-20 16:48:40 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:48:45 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 16:48:50 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-20 16:48:58 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-20 16:48:58 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-20 16:48:59 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-05-20 16:49:06 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 16:49:17 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-20 16:52:06 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:52:24 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 16:52:46 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 17:07:07 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 17:07:38 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 17:09:14 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 17:10:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 17:22:34 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-20 17:22:44 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-20 17:22:49 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-26 22:12:58 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:16:29 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:18:04 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:23:51 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:23:59 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-26 22:24:05 | Jogo retomado por clique (CONTINUAR) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:28:31 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:30:15 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-26 22:30:26 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 09:17:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=1 mortes=0
+2026-05-27 09:18:06 | Morte de jogador | fase=1 estrelas=0 mortes=1
+2026-05-27 09:18:06 | Game over: sem estrelas | fase=1 estrelas=0 mortes=1
+2026-05-27 09:21:37 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:02 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:06 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:06 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:08 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:11 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:17 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:28:31 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 09:29:57 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:30:18 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 09:30:40 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-27 09:35:54 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:36:21 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:37:50 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:38:22 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:39:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:40:30 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:40:33 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 09:40:34 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-27 09:40:34 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-27 09:40:35 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-27 09:41:13 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:43:16 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:43:25 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 09:43:33 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 09:47:31 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 09:47:37 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 09:47:44 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-27 09:47:53 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 10:08:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 10:09:06 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 10:09:11 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-27 10:09:21 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 10:12:45 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 10:12:58 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 10:13:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 10:14:12 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 10:14:16 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-27 10:14:20 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-05-27 10:16:15 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 10:17:18 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 10:18:53 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 10:19:07 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 10:19:16 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-27 12:58:09 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 12:59:58 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:00:21 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:00:50 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:01:00 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 13:01:06 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-27 13:01:09 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-27 13:01:09 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-27 13:04:52 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:05:50 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:06:31 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:14:25 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:14:42 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 13:14:52 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 13:15:12 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-27 13:15:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:16:11 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 13:16:15 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-27 13:17:54 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:18:05 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 13:18:16 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 13:25:36 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:25:48 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 13:26:44 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:27:28 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 13:28:12 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:28:23 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 13:29:08 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 13:29:29 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 13:30:18 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 14:14:59 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 14:15:05 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 14:15:14 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 14:16:07 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 14:16:19 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 14:16:24 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-05-27 14:16:48 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 14:17:01 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-05-27 15:03:27 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 15:03:56 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 15:04:03 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-05-27 15:04:14 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-05-27 15:04:14 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-05-27 15:05:42 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 15:57:02 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 15:57:29 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-27 19:41:58 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 19:42:57 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 19:43:22 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 19:43:42 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 19:46:49 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 19:48:21 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 20:34:05 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 20:34:11 | Morte de jogador | fase=1 estrelas=3 mortes=1
+2026-05-27 20:34:11 | Game over: sem estrelas | fase=1 estrelas=3 mortes=1
+2026-05-27 20:35:10 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-27 20:35:19 | Morte de jogador | fase=1 estrelas=1 mortes=1
+2026-05-27 20:35:25 | Morte de jogador | fase=1 estrelas=2 mortes=2
+2026-05-27 20:35:28 | Morte de jogador | fase=1 estrelas=3 mortes=3
+2026-05-27 20:35:28 | Game over: sem estrelas | fase=1 estrelas=3 mortes=3
+2026-05-27 20:36:10 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=0 mortes=0
+2026-05-27 20:36:16 | Morte de jogador | fase=1 estrelas=1 mortes=1
+2026-05-28 09:59:47 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-05-28 09:59:53 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-05-28 09:59:56 | Jogo pausado | fase=1 estrelas=2 mortes=1
+2026-05-28 09:59:58 | Jogo retomado por clique (CONTINUAR) | fase=1 estrelas=2 mortes=1
+2026-05-28 10:00:00 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-04 17:08:47 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-06-04 17:13:30 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-06-04 17:13:43 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-06-04 17:13:48 | Jogo pausado | fase=1 estrelas=2 mortes=1
+2026-06-04 17:13:51 | Jogo retomado por clique (CONTINUAR) | fase=1 estrelas=2 mortes=1
+2026-06-04 17:14:46 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-04 17:15:16 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-06-04 17:15:31 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-06-04 17:15:41 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-06-04 17:16:19 | Jogo concluído | fase=2 estrelas=1 mortes=2
+2026-06-04 17:16:25 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-06-04 17:16:30 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-06-04 17:16:32 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-04 17:16:34 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-06-04 17:16:34 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-06-06 21:49:41 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-06 21:49:43 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-06 21:50:15 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-06 21:50:23 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-06-06 21:50:29 | Print salvo: screenshots/screenshot_001.bmp | fase=1 estrelas=3 mortes=0
+2026-06-06 21:50:32 | Pasta de prints aberta | fase=1 estrelas=3 mortes=0
+2026-06-06 21:55:56 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-06 21:56:02 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-06-06 21:56:25 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-06-06 21:56:42 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-06 21:56:50 | Jogo pausado | fase=1 estrelas=1 mortes=2
+2026-06-06 21:56:52 | Jogo despausado | fase=1 estrelas=1 mortes=2
+2026-06-06 21:57:30 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-06-06 21:57:30 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-06-06 21:57:33 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-06-06 21:57:47 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-06-06 21:58:02 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-06-06 21:58:23 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-06-06 21:58:49 | Jogo concluído | fase=2 estrelas=1 mortes=2
+2026-06-06 21:58:55 | Novo jogo iniciado após vitória | fase=1 estrelas=3 mortes=0
+2026-06-06 21:58:59 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-06-06 21:59:00 | Voltou ao menu inicial | fase=1 estrelas=3 mortes=0
+2026-06-08 19:59:10 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-08 19:59:22 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-06-08 19:59:38 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-06-08 19:59:52 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-08 20:00:03 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-06-08 20:00:03 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-06-08 20:00:07 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-06-08 20:00:28 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-06-08 20:00:40 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-08 20:00:56 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-06-08 20:00:56 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-06-08 20:00:57 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-06-08 20:01:14 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-06-08 20:01:38 | Morte de jogador | fase=2 estrelas=2 mortes=1
+2026-06-08 20:01:50 | Morte de jogador | fase=2 estrelas=1 mortes=2
+2026-06-08 20:02:18 | Jogo concluído | fase=2 estrelas=1 mortes=2
+2026-06-17 18:50:08 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-06-17 18:50:25 | Mudança de fase: 1 -> 2 | fase=2 estrelas=3 mortes=0
+2026-06-20 10:39:16 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-20 10:39:21 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-20 10:39:22 | Volume alterado pelo menu | fase=1 estrelas=3 mortes=0
+2026-06-20 10:40:11 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-06-20 10:40:47 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-06-20 10:40:51 | Morte de jogador | fase=1 estrelas=1 mortes=2
+2026-06-20 10:41:04 | Morte de jogador | fase=1 estrelas=0 mortes=3
+2026-06-20 10:41:04 | Game over: sem estrelas | fase=1 estrelas=0 mortes=3
+2026-06-20 10:41:08 | Novo jogo iniciado após game over | fase=1 estrelas=3 mortes=0
+2026-06-20 10:41:17 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-07-04 11:29:29 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-07-04 11:29:36 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-07-04 11:29:40 | Jogo retomado por clique (CONTINUAR) | fase=1 estrelas=3 mortes=0
+2026-07-04 11:29:42 | Morte de jogador | fase=1 estrelas=2 mortes=1
+2026-07-04 11:47:42 | Jogo iniciado pelo mouse (MENU) | fase=1 estrelas=3 mortes=0
+2026-07-04 11:47:45 | Jogo pausado | fase=1 estrelas=3 mortes=0
+2026-07-04 11:47:50 | Jogo retomado por clique (CONTINUAR) | fase=1 estrelas=3 mortes=0
+2026-07-04 11:47:52 | Morte de jogador | fase=1 estrelas=2 mortes=1
